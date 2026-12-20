@@ -1,0 +1,8 @@
+{
+  "appId": "com.stock.calculator142",
+  "appName": "142 STOCK CALCULATOR",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
